@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pymongo
+motor
+numpy
+scikit-learn
+websockets
+python-dotenv
