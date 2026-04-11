@@ -6,4 +6,7 @@ numpy
 scikit-learn
 websockets
 python-dotenv
+apscheduler
 pytz
+pandas
+streamlit
